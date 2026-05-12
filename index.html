@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zakaria Ibnelmadani — CV Interactif</title>
+  <meta name="description" content="CV personnel interactif de Zakaria Ibnelmadani, étudiant en Licence Informatique." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- Font Awesome (icônes) -->
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        crossorigin="anonymous" />
+
+  <!-- Notre CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ════════════════════════════════════════════════════════
+     NAVBAR
+     ════════════════════════════════════════════════════════ -->
+<header id="navbar">
+  <div class="logo">ZI</div>
+
+  <!-- Nav links -->
+  <nav id="main-nav">
+    <a href="#header">Accueil</a>
+    <a href="#about">À propos</a>
+    <a href="#competences">Compétences</a>
+    <a href="#formation">Formation</a>
+    <a href="#projets">Projets</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Hamburger mobile -->
+  <button class="hamburger" aria-label="Menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+
+<!-- ════════════════════════════════════════════════════════
+     SECTION 1 — HEADER / HERO
+     ════════════════════════════════════════════════════════ -->
+<section id="header">
+  <div class="container">
+    <div class="hero-inner">
+
+      <!-- Texte gauche -->
+      <div class="hero-text reveal">
+        <p class="greeting">Bonjour, je suis</p>
+
+        <h1>Zine-eddine<br /><em>Ibnelmadani</em></h1>
+
+        <p class="role">
+          Étudiant en <strong>Licence Informatique</strong> · Développeur Web Junior
+        </p>
+
+        <!-- Coordonnées -->
+        <div class="hero-contacts">
+          <a href="mailto:z.ibnelmadani1779@gmail.com">
+            <!-- email icon -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                 stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="4" width="20" height="16" rx="2"/>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+            </svg>
+            z.ibnelmadani1779@gmail.com
+          </a>
+
+          <a href="https://github.com" target="_blank" rel="noopener">
+            <!-- GitHub icon -->
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+            </svg>
+            GitHub
+          </a>
+
+          <a href="https://linkedin.com" target="_blank" rel="noopener">
+            <!-- LinkedIn icon -->
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/>
+              <circle cx="4" cy="4" r="2"/>
+            </svg>
+            LinkedIn
+          </a>
+        </div>
+
+        <!-- Boutons CTA -->
+        <div class="hero-btns">
+          <a href="#projets" class="btn-primary">
+            <i class="fa-solid fa-briefcase"></i> Voir mes projets
+          </a>
+          <a href="#contact" class="btn-outline">
+            <i class="fa-solid fa-paper-plane"></i> Me contacter
+          </a>
+        </div>
+      </div><!-- /hero-text -->
+
+      <!-- Photo droite -->
+      <div class="hero-photo-wrap reveal">
+        <img src="photo.png" alt="Photo de profil de Zakaria Ibnelmadani" class="hero-photo" />
+
+        <!-- Badges flottants -->
+        <div class="float-badge b1">
+          <span class="dot"></span> Disponible
+        </div>
+        <div class="float-badge b2">
+          <i class="fa-brands fa-react" style="color:#61dafb"></i>&nbsp; ReactJS
+        </div>
+        <div class="float-badge b3">
+          <i class="fa-brands fa-js" style="color:#f0b429"></i>&nbsp; JavaScript
+        </div>
+      </div>
+
+    </div><!-- /hero-inner -->
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════════════════
+     SECTION 2 — À PROPOS
+     ════════════════════════════════════════════════════════ -->
+<section id="about">
+  <div class="container">
+    <div class="reveal">
+      <div class="divider"></div>
+      <h2 class="section-title">À <span>propos</span></h2>
+      <p class="section-subtitle">Qui suis-je ?</p>
+    </div>
+
+    <div class="about-grid">
+      <!-- Texte biographique -->
+      <div class="about-text reveal">
+        <p>
+          Je suis <strong>Zine-eddine Ibnelmadani</strong>, étudiant passionné en
+          <strong>Licence Informatique</strong>, actuellement en deuxième année.
+          Originaire du Maroc, je me spécialise dans le développement web et je
+          m'efforce chaque jour d'améliorer mes compétences techniques.
+        </p>
+        <p>
+          Mon parcours a débuté avec un <strong>Baccalauréat Sciences Physiques</strong>
+          en 2024, ce qui m'a donné une solide base analytique. Depuis, j'ai plongé
+          dans l'univers du web : HTML, CSS, JavaScript, jQuery et ReactJS n'ont
+          plus de secrets pour moi.
+        </p>
+        <p>
+          En dehors du code, je m'intéresse à l'<strong>intelligence artificielle</strong>,
+          au développement de jeux vidéo et à la résolution de problèmes algorithmiques.
+          Mon objectif est de devenir un développeur full-stack accompli et de contribuer
+          à des projets innovants à fort impact.
+        </p>
+      </div>
+
+      <!-- Cartes de stats -->
+      <div class="about-stats reveal">
+        <div class="stat-card">
+          <div class="num">L2</div>
+          <div class="label">Niveau d'études</div>
+        </div>
+        <div class="stat-card">
+          <div class="num">3+</div>
+          <div class="label">Projets réalisés</div>
+        </div>
+        <div class="stat-card">
+          <div class="num">6</div>
+          <div class="label">Technologies maîtrisées</div>
+        </div>
+        <div class="stat-card">
+          <div class="num">2024</div>
+          <div class="label">Début du cursus</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════════════════
+     SECTION 3 — COMPÉTENCES
+     ════════════════════════════════════════════════════════ -->
+<section id="competences">
+  <div class="container">
+    <div class="reveal">
+      <div class="divider"></div>
+      <h2 class="section-title">Mes <span>compétences</span></h2>
+      <p class="section-subtitle">Technologies et outils maîtrisés</p>
+    </div>
+
+    <!-- Grille de barres de progression (animées par jQuery) -->
+    <div class="skills-grid">
+
+      <!-- HTML5 -->
+      <div class="skill-item reveal">
+        <div class="skill-header">
+          <div class="skill-name">
+            <span class="skill-icon">
+              <i class="fa-brands fa-html5" style="color:#e34f26"></i>
+            </span>
+            HTML5
+          </div>
+          <span class="skill-pct">0%</span>
+        </div>
+        <div class="skill-bar-bg">
+          <div class="skill-bar" data-width="90"></div>
+        </div>
+      </div>
+
+      <!-- CSS3 -->
+      <div class="skill-item reveal">
+        <div class="skill-header">
+          <div class="skill-name">
+            <span class="skill-icon">
+              <i class="fa-brands fa-css3-alt" style="color:#1572b6"></i>
+            </span>
+            CSS3
+          </div>
+          <span class="skill-pct">0%</span>
+        </div>
+        <div class="skill-bar-bg">
+          <div class="skill-bar" data-width="85"></div>
+        </div>
+      </div>
+
+      <!-- JavaScript -->
+      <div class="skill-item reveal">
+        <div class="skill-header">
+          <div class="skill-name">
+            <span class="skill-icon">
+              <i class="fa-brands fa-js" style="color:#f0b429"></i>
+            </span>
+            JavaScript
+          </div>
+          <span class="skill-pct">0%</span>
+        </div>
+        <div class="skill-bar-bg">
+          <div class="skill-bar" data-width="75"></div>
+        </div>
+      </div>
+
+      <!-- jQuery -->
+      <div class="skill-item reveal">
+        <div class="skill-header">
+          <div class="skill-name">
+            <span class="skill-icon" style="font-size:.6rem;font-weight:900">jQ</span>
+            jQuery
+          </div>
+          <span class="skill-pct">0%</span>
+        </div>
+        <div class="skill-bar-bg">
+          <div class="skill-bar" data-width="70"></div>
+        </div>
+      </div>
+
+      <!-- ReactJS -->
+      <div class="skill-item reveal">
+        <div class="skill-header">
+          <div class="skill-name">
+            <span class="skill-icon">
+              <i class="fa-brands fa-react" style="color:#61dafb"></i>
+            </span>
+            ReactJS
+          </div>
+          <span class="skill-pct">0%</span>
+        </div>
+        <div class="skill-bar-bg">
+          <div class="skill-bar" data-width="65"></div>
+        </div>
+      </div>
+
+      <!-- Git / GitHub -->
+      <div class="skill-item reveal">
+        <div class="skill-header">
+          <div class="skill-name">
+            <span class="skill-icon">
+              <i class="fa-brands fa-git-alt" style="color:#f05032"></i>
+            </span>
+            Git / GitHub
+          </div>
+          <span class="skill-pct">0%</span>
+        </div>
+        <div class="skill-bar-bg">
+          <div class="skill-bar" data-width="72"></div>
+        </div>
+      </div>
+
+    </div><!-- /skills-grid -->
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════════════════
+     SECTION 4 — FORMATION (accordéon jQuery)
+     ════════════════════════════════════════════════════════ -->
+<section id="formation">
+  <div class="container">
+    <div class="reveal">
+      <div class="divider"></div>
+      <h2 class="section-title">Ma <span>formation</span></h2>
+      <p class="section-subtitle">Parcours académique</p>
+    </div>
+
+    <div class="accordion reveal">
+
+      <!-- Item 1 : Licence Informatique -->
+      <div class="acc-item">
+        <div class="acc-header">
+          <div class="acc-left">
+            <div class="acc-icon">🎓</div>
+            <div>
+              <div class="acc-title">Licence Informatique — L2</div>
+              <div class="acc-meta">2024 – en cours · Maroc</div>
+            </div>
+          </div>
+          <div class="acc-arrow">
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+        </div>
+        <div class="acc-body">
+          <p>Formation en informatique axée sur les fondements de la programmation et du développement web moderne.</p>
+          <ul>
+            <li>Programmation Web : HTML, CSS, JavaScript, jQuery, ReactJS</li>
+            <li>Algorithmique et structures de données</li>
+            <li>Programmation orientée objet en C++ et Java</li>
+            <li>Bases de données relationnelles (SQL)</li>
+            <li>Réseaux informatiques et systèmes d'exploitation</li>
+            <li>Mathématiques pour l'informatique</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Item 2 : Baccalauréat -->
+      <div class="acc-item">
+        <div class="acc-header">
+          <div class="acc-left">
+            <div class="acc-icon">🏫</div>
+            <div>
+              <div class="acc-title">Baccalauréat Sciences Physiques</div>
+              <div class="acc-meta">2024 · Maroc</div>
+            </div>
+          </div>
+          <div class="acc-arrow">
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+        </div>
+        <div class="acc-body">
+          <p>Diplôme de fin d'études secondaires, filière Sciences Physiques, obtenu avec mention.</p>
+          <ul>
+            <li>Physique-Chimie approfondies</li>
+            <li>Mathématiques avancées</li>
+            <li>Sciences de la vie et de la Terre</li>
+            <li>Informatique et NTIC</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Item 3 : Auto-formation -->
+      <div class="acc-item">
+        <div class="acc-header">
+          <div class="acc-left">
+            <div class="acc-icon">💡</div>
+            <div>
+              <div class="acc-title">Apprentissage Autonome & Certifications</div>
+              <div class="acc-meta">2023 – présent · En ligne</div>
+            </div>
+          </div>
+          <div class="acc-arrow">
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+        </div>
+        <div class="acc-body">
+          <p>Formation continue via des plateformes en ligne et des projets personnels.</p>
+          <ul>
+            <li>Cours JavaScript moderne (ES6+)</li>
+            <li>Introduction à ReactJS et aux composants fonctionnels</li>
+            <li>Git & GitHub — gestion de version</li>
+            <li>Développement de jeux en C++ avec SFML</li>
+            <li>Responsive Design et bonnes pratiques UI/UX</li>
+          </ul>
+        </div>
+      </div>
+
+    </div><!-- /accordion -->
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════════════════
+     SECTION 5 — PROJETS (composants React)
+     ════════════════════════════════════════════════════════ -->
+<section id="projets">
+  <div class="container">
+    <div class="reveal">
+      <div class="divider"></div>
+      <h2 class="section-title">Mes <span>projets</span></h2>
+      <p class="section-subtitle">Réalisations personnelles et académiques</p>
+    </div>
+
+    <!-- React monte les ProjectCard ici -->
+    <div id="react-projects" class="reveal">
+      <!-- Fallback pendant le chargement React -->
+      <p style="color:var(--muted);text-align:center;padding:2rem;">
+        Chargement des projets…
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════════════════
+     SECTION 6 — CONTACT
+     ════════════════════════════════════════════════════════ -->
+<section id="contact">
+  <div class="container">
+    <div class="reveal">
+      <div class="divider"></div>
+      <h2 class="section-title">Me <span>contacter</span></h2>
+      <p class="section-subtitle">Discutons de vos projets ou opportunités</p>
+    </div>
+
+    <div class="contact-grid reveal">
+
+      <!-- Infos contact -->
+      <div class="contact-info">
+        <h3>Travaillons ensemble !</h3>
+        <p>
+          Je suis ouvert aux opportunités de stage, de collaboration académique
+          ou de projets freelance. N'hésitez pas à me contacter.
+        </p>
+
+        <div class="contact-item">
+          <div class="ci-icon"><i class="fa-solid fa-envelope"></i></div>
+          <div class="ci-text">
+            <small>Email</small>
+            <a href="mailto:z.ibnelmadani1779@gmail.com">z.ibnelmadani1779@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="ci-icon"><i class="fa-brands fa-github"></i></div>
+          <div class="ci-text">
+            <small>GitHub</small>
+            <a href="https://github.com" target="_blank" rel="noopener">github.com/ibnelmadani</a>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="ci-icon"><i class="fa-brands fa-linkedin"></i></div>
+          <div class="ci-text">
+            <small>LinkedIn</small>
+            <a href="https://linkedin.com" target="_blank" rel="noopener">linkedin.com/in/ibnelmadani</a>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="ci-icon"><i class="fa-solid fa-location-dot"></i></div>
+          <div class="ci-text">
+            <small>Localisation</small>
+            <span>Maroc</span>
+          </div>
+        </div>
+      </div><!-- /contact-info -->
+
+      <!-- Formulaire HTML — validation jQuery -->
+      <div class="contact-form-wrap">
+        <form id="contact-form" class="contact-form" novalidate>
+
+          <!-- Champ Nom -->
+          <div class="form-group">
+            <label for="f-nom">Votre nom</label>
+            <input type="text" id="f-nom" placeholder="Ibnelmadani Zine-eddine" />
+            <span class="error-msg"></span>
+          </div>
+
+          <!-- Champ Email -->
+          <div class="form-group">
+            <label for="f-email">Votre email</label>
+            <input type="email" id="f-email" placeholder="exemple@email.com" />
+            <span class="error-msg"></span>
+          </div>
+
+          <!-- Champ Message -->
+          <div class="form-group">
+            <label for="f-message">Votre message</label>
+            <textarea id="f-message" placeholder="Bonjour Zine-eddine, je souhaite vous proposer…"></textarea>
+            <span class="error-msg"></span>
+          </div>
+
+          <button type="submit" class="btn-primary">
+            <i class="fa-solid fa-paper-plane"></i> Envoyer le message
+          </button>
+        </form>
+
+        <!-- Message de succès (affiché par jQuery après validation) -->
+        <div id="form-success">
+          ✅ Merci ! Votre message a bien été envoyé. Je vous répondrai dans les plus brefs délais.
+        </div>
+      </div><!-- /contact-form-wrap -->
+
+    </div><!-- /contact-grid -->
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════════════════
+     FOOTER
+     ════════════════════════════════════════════════════════ -->
+<footer>
+  <p>
+    Conçu &amp; développé par <span>Zine-eddine Ibnelmadani</span> · 2025
+    &nbsp;·&nbsp; HTML · CSS · jQuery · ReactJS
+  </p>
+</footer>
+
+
+<
+
+<!-- jQuery -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+        crossorigin="anonymous"></script>
+
+<!-- React + ReactDOM (version development pour CDN simple) -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.development.js"
+        crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.development.js"
+        crossorigin="anonymous"></script>
+
+<!-- Nos scripts -->
+<script src="jquery-interactions.js"></script>
+<script src="react-components.js"></script>
+
+</body>
+</html>
